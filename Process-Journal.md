@@ -1,1 +1,1 @@
-Process Journal
+4/17-Here is what I have for the [2d map](https://github.com/gemna117/quake-2/wiki/2d-top-down-map).

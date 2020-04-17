@@ -1,1 +1,1 @@
-This level is a hospital or asylum type setting. 
+This level is a hospital or asylum type setting. It will have two floors.

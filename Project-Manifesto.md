@@ -1,1 +1,1 @@
-Manifesto
+This level is a hospital or asylum type setting. 

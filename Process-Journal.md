@@ -5,3 +5,5 @@
 4/23-I've got the second floor of the hospital modeled out and the first floor is mostly done. I'm still deciding what to do with the open space on the first floor-I want it to be somewhat different from the second floor. 
 ![](https://github.com/gemna117/quake-2/blob/master/pictures/mentalmadness%20second%20floor.png)
 ![](https://github.com/gemna117/quake-2/blob/master/pictures/mentalmadness%20first%20floor.png)
+
+4/24-Here's a [video](https://youtu.be/S-QcgcM441g) showing off the greyboxing I've done so far and explaining the layout.

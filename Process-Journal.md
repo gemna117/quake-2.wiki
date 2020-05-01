@@ -7,3 +7,5 @@
 ![](https://github.com/gemna117/quake-2/blob/master/pictures/mentalmadness%20first%20floor.png)
 
 4/24-Here's a [video](https://youtu.be/S-QcgcM441g) showing off the greyboxing I've done so far and explaining the layout.
+
+4/30-I finished the first floor and have decided where to place keys. There are text triggers, but until I'm able to get my map to compile in the game, I can't tell if they're functioning properly. I might add a third floor just to have a bit more to my map.

@@ -10,5 +10,6 @@
 
 4/30-I finished the first floor and have decided where to place keys. There are text triggers, but until I'm able to get my map to compile in the game, I can't tell if they're functioning properly. I might add a third floor just to have a bit more to my map.
 ![](https://github.com/gemna117/quake-2/blob/master/pictures/mentalmadness%20texturing.png)
+![](https://github.com/gemna117/quake-2/blob/master/pictures/mental%20madness%20progress.png)
 
 5/2-Here is a [video](https://youtu.be/paTvHShclZ8) of my map which is now able to compile in the game. 
